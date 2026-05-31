@@ -1,9 +1,3 @@
-**Author:** Amar Jahiji
-**Institution:** South East European University (SEEU) — Faculty of Contemporary Sciences and Technologies
-**Programme:** BSc in Computer Sciences
-**Mentor:** Prof. Jaumin Ajdari
-**Year:** 2026
-
 > This page is the full project documentation for SDP4J, adapted from the bachelor capstone thesis.
 > For installation and a quick start, see the [README](https://github.com/amarjahiji/SDP4J).
 
