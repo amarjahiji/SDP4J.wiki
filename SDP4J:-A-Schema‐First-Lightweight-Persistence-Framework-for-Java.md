@@ -1,5 +1,3 @@
-# SDP4J: A Schema-First Lightweight Persistence Framework for Java
-
 **Author:** Amar Jahiji
 **Institution:** South East European University (SEEU) — Faculty of Contemporary Sciences and Technologies
 **Programme:** BSc in Computer Sciences
